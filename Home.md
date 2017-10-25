@@ -1,9 +1,3 @@
-# Background
-## Lesion symptom mapping
-Voxel-based lesion-symptom mapping (VLSM) has become a common method for localizing brain function (Bates et al., 2003), relating behavioral performance to the status of each voxel in the brain as lesioned/spared across a patient sample. Voxels where lesions covary with performance are inferred to relate to the behavior under investigation. Traditional VLSM assumes independence across voxels, but this assumption is unwarranted given spatial autocorrelation inherent to neuroimaging data and the non-random distribution of lesions (Husain & Nachev, 2007). Simulations show this assumption can lead to biased lesion-symptom maps, but that multivariate methods may reduce this error (Mah et al., 2014). Recently, such a multivariate method, support vector regression (SVR-LSM), has outperformed traditional VLSM (Zhang et al., 2014). 
-## Support vector regression
-Support vector machine (SVM) a machine learning method used to build predictive models of complex phenomena by applying patterns discovered in training set. SVR is adaptation of SVR to regression framework.
-
 ## Initial SVR-LSM implementation
 Application to LSM developed by Zhang et al. (2014)
 ** Voxel values of lesion maps are features (1/0) 
