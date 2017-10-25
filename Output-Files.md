@@ -19,8 +19,8 @@ If permutation testing for voxelwise and clusterwise thresholding is conducted, 
 #### Voxelwise thresholding output
 * Beta value cutoff mask.nii: This file contains SVR-β values that correspond to the voxelwise critical P value specified for voxelwise thresholding in the analysis. Note that these values are different from voxel to voxel, which is different from traditional mass-univariate analyses.
 * Thresholded P values: This file contains SVR-β values observed in the analysis translated into P values (based on permutation testing). If "Invert p-map" is selected in the analysis, then the values are 1-P so that .995 is equivalent to a P value of .005. This can assist with viewing in image viewing software. Otherwise, the values are raw P values, so that .995 corresponds to a P value of .995 (very not significant).
-* Voxelwise thresholded bet map.nii:
-* Voxelwise thresholded beta map_clustidx.nii:
+* Voxelwise thresholded beta map.nii: This file contains voxels that meet the voxelwise critical value specified in the analysis. 
+* Voxelwise thresholded beta map_clustidx.nii: This file takes the Voxelwise thresholded beta map.nii and replaces each discrete cluster with a number label that can be looked up in the Clusterwise thresholding output subdirectory file "Table of clusters.txt." Note that this file does not reflect apply the clusterwise thresholding, so many cluster labels may be present. Most or all of these will not meet the critical cluster threshold criterion.
 
 #### Clusterwise thresholding output
 * Largest clusters.mat: This file contains a list of volumes of the single largest clusters that survived voxelwise thresholding at each permutation step of the clusterwise permutation process. This list is sorted to determine the critical cluster size value corresponding to a requested clusterwise P value.
