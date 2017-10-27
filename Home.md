@@ -18,7 +18,7 @@ This implementation is an adaptation of the existing SVR-LSM (Zhang et al., 2014
 Cluster level family-wise error correction is conducted via permutation testing.
 ## Flexible handling of covariates 
 Arbitrary covariates are handled via nuisance model with a statistical partialing out strategy.
-### Lesion-volume control methods
+## Lesion-volume control methods
 Five options for lesion volume control are provided, including:
 * No correction
 * Direct Total Lesion Volume Control (dTLVC; Zhang et al., 2014), divide voxel values by sqrt of lesion volume
