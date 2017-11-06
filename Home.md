@@ -2,7 +2,7 @@
 The application of support vector regression to lesion-symptom mapping was developed by Zhang et al. (2014). The approach treats voxel values of lesion maps as features (1/0) and the behavioral vector as the target of training. After the model is trained, the predictive hyperplane is back-projected into brain space to visualize the findings (SVR-β map). Voxelwise reliability is determined by a voxelwise threshold determined via permutation testing.
 
 ## This Implementation
-This implementation is an adaptation of the existing SVR-LSM (Zhang et al., 2014), and is described in DeMarco & Turkeltaub (submitted).
+This implementation is an adaptation of the existing SVR-LSM (Zhang et al., 2014), and is described in DeMarco & Turkeltaub (2017).
 
 ## New Features
 * Clusterwise FWE correction via permutation testing
