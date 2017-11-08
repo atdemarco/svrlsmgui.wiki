@@ -21,10 +21,9 @@ Arbitrary covariates are handled via nuisance model with a statistical partialin
 ## Lesion-volume control methods
 Five options for lesion volume control are provided, including:
 * No correction
-* Direct Total Lesion Volume Control (dTLVC; Zhang et al., 2014), divide voxel values by sqrt of lesion volume
-but does not affect spared (zero valued) voxels
-* Regress on Behavior
-* Regress on Lesion Data
-* Regress on Both: Regress lesion volume out of both lesion/behavior data. Equivalent to addt’l predictor in a multiple regression
+* Direct Total Lesion Volume Control (dTLVC; Zhang et al., 2014): This approach divides the 1-values in lesioned voxels of lesion tracings by the square root of the lesion volume of each participant. Importantly, this does not transform spared 0-valued voxels, as zero divided by any value beside zero is also zero. In DeMarco & Turkeltaub (2017) we suggest that this remaining bias in unlesioned voxels is problematic when the behavior of interest is correlated with lesion volume.
+* Regress on Behavior: This method covaries lesion volume out of the behavioral vector a la a semi-partial correlation.
+* Regress on Lesion Data: This method covaries lesion volume out the raw 1/0 lesion map data on a voxel by voxel basis, a la a semi-partial correlation.
+* Regress on Both: This method covaries lesion volume out of both lesion data and the behavior vector, a la a partial correlation. It is conceptually equivalent to an additional predictor in a multiple regression
 ## Diagnostic output
 ADD ME
