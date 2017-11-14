@@ -10,6 +10,8 @@ This implementation is described in DeMarco & Turkeltaub (2017), which is an ada
 * Flexible handling of covariates via nuisance models
 * Load/save configuration files
 * Parallelization
+* Batch run pre-saved analysis configurations from command line or graphic interface
+* Invoke from command line with custom scripts
 * Basic output summary and overview
 * Model diagnostics
 
