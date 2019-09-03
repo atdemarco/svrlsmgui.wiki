@@ -27,5 +27,3 @@ Five options for lesion volume control are provided, including:
 * Regress on Behavior: This method covaries lesion volume out of the behavioral vector a la a semi-partial correlation.
 * Regress on Lesion Data: This method covaries lesion volume out the raw 1/0 lesion map data on a voxel by voxel basis, a la a semi-partial correlation.
 * Regress on Both: This method covaries lesion volume out of both lesion data and the behavior vector, a la a partial correlation. It is conceptually equivalent to an additional predictor in a multiple regression
-## Diagnostic output
-ADD ME
